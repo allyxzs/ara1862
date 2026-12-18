@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 334" font-family="sans-serif">
+<rect width="760" height="334" fill="#0a1120"/>
+<text x="28" y="38" fill="#e8eefc" font-size="21" font-weight="bold">ARA 1862 — season score by route (June)</text>
+<text x="28" y="79" fill="#a9b8d8" font-size="14">Glacier Line</text>
+<rect x="230" y="62" width="430" height="22" rx="7" fill="#fb923c"/>
+<text x="672" y="79" fill="#e8eefc" font-size="14" font-weight="bold">9.6</text>
+<text x="28" y="123" fill="#a9b8d8" font-size="14">Fjord Edge Railway</text>
+<rect x="230" y="106" width="412" height="22" rx="7" fill="#fb923c"/>
+<text x="654" y="123" fill="#e8eefc" font-size="14" font-weight="bold">9.2</text>
+<text x="28" y="167" fill="#a9b8d8" font-size="14">Coastal Cliff Railway</text>
+<rect x="230" y="150" width="394" height="22" rx="7" fill="#fb923c"/>
+<text x="636" y="167" fill="#e8eefc" font-size="14" font-weight="bold">8.8</text>
+<text x="28" y="211" fill="#a9b8d8" font-size="14">Highland Moor Line</text>
+<rect x="230" y="194" width="322" height="22" rx="7" fill="#fb923c"/>
+<text x="564" y="211" fill="#e8eefc" font-size="14" font-weight="bold">7.2</text>
+<text x="28" y="255" fill="#a9b8d8" font-size="14">Canyon Switchback</text>
+<rect x="230" y="238" width="206" height="22" rx="7" fill="#fb923c"/>
+<text x="448" y="255" fill="#e8eefc" font-size="14" font-weight="bold">4.6</text>
+<text x="28" y="299" fill="#a9b8d8" font-size="14">Volcano Rim Line</text>
+<rect x="230" y="282" width="194" height="22" rx="7" fill="#fb923c"/>
+<text x="436" y="299" fill="#e8eefc" font-size="14" font-weight="bold">4.3</text>
+</svg>
