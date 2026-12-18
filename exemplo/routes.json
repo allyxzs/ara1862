@@ -1,0 +1,103 @@
+{
+  "month": 6,
+  "routes": [
+    {
+      "name": "Glacier Line",
+      "country": "Alps (fictional)",
+      "length_km": 145,
+      "elevation_gain_m": 1820,
+      "max_altitude_m": 2253,
+      "tunnels": 55,
+      "viaducts": 196,
+      "best_months": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "booking_lead_days": 90,
+      "scenic": 9.6
+    },
+    {
+      "name": "Coastal Cliff Railway",
+      "country": "Atlantic (fictional)",
+      "length_km": 92,
+      "elevation_gain_m": 640,
+      "max_altitude_m": 420,
+      "tunnels": 31,
+      "viaducts": 18,
+      "best_months": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "booking_lead_days": 30,
+      "scenic": 8.8
+    },
+    {
+      "name": "Highland Moor Line",
+      "country": "North (fictional)",
+      "length_km": 264,
+      "elevation_gain_m": 890,
+      "max_altitude_m": 512,
+      "tunnels": 4,
+      "viaducts": 33,
+      "best_months": [
+        7,
+        8
+      ],
+      "booking_lead_days": 45,
+      "scenic": 9.0
+    },
+    {
+      "name": "Canyon Switchback",
+      "country": "Desert (fictional)",
+      "length_km": 118,
+      "elevation_gain_m": 1450,
+      "max_altitude_m": 1980,
+      "tunnels": 22,
+      "viaducts": 9,
+      "best_months": [
+        3,
+        4,
+        10,
+        11
+      ],
+      "booking_lead_days": 60,
+      "scenic": 8.4
+    },
+    {
+      "name": "Fjord Edge Railway",
+      "country": "Fjords (fictional)",
+      "length_km": 96,
+      "elevation_gain_m": 860,
+      "max_altitude_m": 864,
+      "tunnels": 20,
+      "viaducts": 12,
+      "best_months": [
+        6,
+        7,
+        8
+      ],
+      "booking_lead_days": 75,
+      "scenic": 9.2
+    },
+    {
+      "name": "Volcano Rim Line",
+      "country": "Islands (fictional)",
+      "length_km": 403,
+      "elevation_gain_m": 2100,
+      "max_altitude_m": 1740,
+      "tunnels": 68,
+      "viaducts": 41,
+      "best_months": [
+        12,
+        1,
+        2
+      ],
+      "booking_lead_days": 21,
+      "scenic": 7.9
+    }
+  ]
+}
