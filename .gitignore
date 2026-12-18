@@ -1,0 +1,6 @@
+bin/.ara1862-bin
+__pycache__/
+*.pyc
+.DS_Store
+target/
+node_modules/
